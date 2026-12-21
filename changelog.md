@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## 1.6.0 - 2026-12-21
+
 ### Changed
 - [Upgrade the Oracle JDBC driver to 23.26.4.0.0 to support GraalVM 25 native images](https://github.com/ballerina-platform/ballerina-library/issues/9211)
 - Update the minimum Ballerina distribution to 2201.12.0 (Swan Lake Update 12)
